@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.wrangler/
+.dev.vars
+wrangler.jsonc
+worker-configuration.d.ts
+.DS_Store
+*.log

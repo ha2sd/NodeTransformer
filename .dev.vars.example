@@ -1,0 +1,4 @@
+# Copy to .dev.vars for local development (never commit .dev.vars)
+# Either ADMIN_PASSWORD_HASH (pbkdf2$<saltHex>$<hashHex>) or ADMIN_PASSWORD can be set.
+ADMIN_PASSWORD=admin123456
+JWT_SECRET=change-this-to-a-long-random-secret

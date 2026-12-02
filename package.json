@@ -1,0 +1,44 @@
+{
+  "name": "node-transformer",
+  "version": "0.0.1",
+  "description": "Lightweight chained-proxy subscription hub and base config merger for Loon and Mihomo on Cloudflare Workers",
+  "homepage": "https://github.com/ha2sd/NodeTransformer#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ha2sd/NodeTransformer.git"
+  },
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && wrangler deploy",
+    "test": "vitest run",
+    "cf-typegen": "wrangler types",
+    "db:migrate:local": "wrangler d1 migrations apply node-transformer-db --local"
+  },
+  "dependencies": {
+    "hono": "^4.7.0",
+    "lucide-react": "^0.511.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "yaml": "^2.7.0",
+    "zod": "^4.5.0"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.2.0",
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.8.0",
+    "vite": "^6.3.0",
+    "vitest": "^3.2.0",
+    "wrangler": "^4.14.0"
+  }
+}
